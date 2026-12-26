@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>KeavctHub — Free Online Tools</title>
+<style>
+:root{--ink:#191a23;--muted:#777b89;--line:#e9eaf0;--bg:#fafbfe;--purple:#6756d9;--pale:#f1efff;--green:#16865b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+button,input{font:inherit}button{cursor:pointer}.top{height:68px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(18px,calc((100% - 1080px)/2));position:sticky;top:0;z-index:4}
+.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:19px;letter-spacing:-.6px}.mark{width:35px;height:35px;border-radius:11px;background:var(--purple);color:#fff;display:grid;place-items:center;font-weight:900}
+.nav{display:flex;gap:20px}.nav a{font-size:13px;color:#555968;text-decoration:none}.nav a:hover{color:var(--purple)}
+.wrap{max-width:1080px;margin:auto;padding:45px 20px 65px}.hero{padding:38px 0 34px}.pill{display:inline-flex;align-items:center;gap:7px;border:1px solid #e3e0fb;background:#faf9ff;color:var(--purple);border-radius:30px;padding:7px 11px;font-size:11px;font-weight:800;letter-spacing:.5px;text-transform:uppercase}
+h1{font-size:clamp(34px,7vw,55px);letter-spacing:-2px;line-height:1.04;margin:18px 0 13px}.hero p{font-size:15px;line-height:1.7;color:var(--muted);max-width:590px;margin:0}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin:25px 0 15px}.section-head h2{font-size:19px;margin:0;letter-spacing:-.5px}.section-head span{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:20px;min-height:202px;display:flex;flex-direction:column;transition:.18s}.card:hover{transform:translateY(-3px);box-shadow:0 14px 32px #20243a0c;border-color:#dcd7ff}.ico{width:45px;height:45px;border-radius:14px;background:var(--pale);display:grid;place-items:center;font-size:22px;margin-bottom:17px}.card h3{font-size:16px;margin:0 0 7px}.card p{font-size:13px;line-height:1.55;color:var(--muted);margin:0 0 17px}.btn{border:0;border-radius:10px;background:var(--purple);color:white;padding:11px 15px;font-size:13px;font-weight:750}.btn:hover{filter:brightness(.96)}.btn.secondary{background:#f1f2f6;color:#363947}.btn:disabled{opacity:.5;cursor:not-allowed}
+.workspace{margin-top:25px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:23px;scroll-margin-top:90px}.hidden{display:none!important}.back{border:0;background:none;color:var(--purple);font-weight:750;padding:0;margin-bottom:20px}.workspace h2{font-size:24px;letter-spacing:-.8px;margin:0 0 8px}.desc{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 20px}
+.field label{display:block;font-size:12px;font-weight:750;margin-bottom:8px}.field input[type=text],.field input[type=url]{width:100%;border:1px solid var(--line);border-radius:11px;padding:13px;outline:none}.field input:focus{border-color:var(--purple);box-shadow:0 0 0 3px #6756d91a}
+.row{display:flex;gap:9px}.row>*{min-width:0}.row input{flex:1}.upload{border:1.5px dashed #d4d5df;border-radius:14px;background:#fcfcff;padding:23px;text-align:center}.upload strong{display:block;font-size:14px;margin-bottom:6px}.upload p{font-size:12px;color:var(--muted);margin:0 0 12px}.upload input{max-width:100%;font-size:12px}
+.note{background:#fff9e9;border:1px solid #f0e4c1;color:#705a25;border-radius:12px;padding:13px 14px;font-size:12px;line-height:1.55;margin-top:16px}.result{padding:13px;border-radius:11px;background:#f2f0ff;color:#4d42a6;font-size:12px;line-height:1.55;margin-top:13px;overflow-wrap:anywhere}.result.error{background:#fff0f0;color:#a33d3d}.result.success{background:#edfaf3;color:#176b49}
+.mini{font-size:11px;color:var(--muted);line-height:1.5;margin-top:9px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.feature{padding:16px;border:1px solid var(--line);border-radius:14px;background:#fff}.feature b{display:block;font-size:13px;margin-bottom:5px}.feature span{font-size:11px;color:var(--muted)}
+footer{text-align:center;padding:25px;color:#969aa6;font-size:11px}
+@media(max-width:740px){.grid{grid-template-columns:1fr}.card{min-height:165px}.nav{gap:12px}.nav a{font-size:12px}.wrap{padding-top:25px}.hero{padding:25px 0}.features{grid-template-columns:1fr}.workspace{padding:18px}.top{padding:0 15px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark">K</span> KeavctHub</div>
+  <nav class="nav"><a href="#tools">Tools</a><a href="#about">Tentang</a></nav>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <span class="pill">✦ Free digital tools · No account</span>
+    <h1>Tools digital,<br>semua dalam satu tempat.</h1>
+    <p>Gunakan tools sederhana langsung dari browser. Gratis, tanpa daftar akun, dan dirancang agar nyaman digunakan lewat HP maupun komputer.</p>
+  </section>
+
+  <section id="tools">
+    <div class="section-head"><h2>Jelajahi tools</h2><span>3 tools utama</span></div>
+    <div class="grid">
+      <article class="card"><div class="ico">▶</div><h3>TikTok Link Tool</h3><p>Periksa dan siapkan tautan video TikTok. Unduh hanya konten yang kamu miliki atau diizinkan pemiliknya.</p><button class="btn" onclick="openTool('tiktok')">Buka tool →</button></article>
+      <article class="card"><div class="ico">♫</div><h3>MP3 Converter</h3><p>Ubah file audio yang didukung menjadi MP3 langsung di browser perangkatmu.</p><button class="btn" onclick="openTool('mp3')">Buka tool →</button></article>
+      <article class="card"><div class="ico">☁</div><h3>File Share</h3><p>Pilih file dan siapkan pratinjau lokal. Link publik membutuhkan penyimpanan cloud.</p><button class="btn" onclick="openTool('hosting')">Buka tool →</button></article>
+    </div>
+  </section>
+
+  <section id="workspace" class="workspace hidden">
+    <button class="back" onclick="closeTool()">← Kembali ke tools</button>
+    <h2 id="toolTitle"></h2><p id="toolDesc" class="desc"></p>
+    <div id="toolContent"></div>
+  </section>
+
+  <section id="about" class="features">
+    <div class="feature"><b>Gratis digunakan</b><span>Tidak ada paket berlangganan.</span></div>
+    <div class="feature"><b>Tanpa akun</b><span>Buka website dan langsung gunakan tools.</span></div>
+    <div class="feature"><b>Mobile friendly</b><span>Tampilan menyesuaikan layar HP dan PC.</span></div>
+  </section>
+  <div class="note"><b>Info:</b> Website ini merupakan versi awal. Konversi MP3 berjalan di browser dan memerlukan koneksi untuk memuat library konversi. TikTok link tool belum mengunduh video. File Share belum mengunggah file ke internet; penyimpanan cloud dan link publik perlu backend.</div>
+</main>
+<footer>© 2026 KeavctHub · Free tools for everyone</footer>
+<script>
+const $=id=>document.getElementById(id);
+const config={
+ tiktok:{title:'TikTok Link Tool',desc:'Tempel tautan video yang kamu miliki atau mendapat izin untuk gunakan.',html:`
+  <div class="field"><label for="ttUrl">Link video TikTok</label><div class="row"><input id="ttUrl" type="url" placeholder="https://www.tiktok.com/@username/video/..."><button class="btn" onclick="checkTikTok()">Periksa</button></div></div>
+  <div id="ttResult"></div>
+  <p class="mini">Tool ini hanya memeriksa format tautan. Pengunduhan tanpa watermark dari layanan pihak ketiga tidak disediakan di versi ini.</p>`},
+ mp3:{title:'MP3 Converter',desc:'Konversi file audio yang kamu miliki atau boleh kamu gunakan. File diproses di browser.',html:`
+  <div class="upload"><strong>Pilih file audio</strong><p>Format yang didukung bergantung pada browser perangkat.</p><input id="audioFile" type="file" accept="audio/*"></div>
+  <div style="margin-top:15px"><button class="btn" id="convertBtn" onclick="convertMP3()">Konversi ke MP3</button></div><div id="mp3Result"></div>
+  <p class="mini">Konversi file besar bisa memerlukan memori dan waktu lebih banyak pada HP.</p>`},
+ hosting:{title:'File Share',desc:'Pilih file untuk melihat pratinjau lokal. Belum ada file yang dikirim ke server.',html:`
+  <div class="upload"><strong>Pilih file dari perangkat</strong><p>Pratinjau lokal — file tidak diunggah.</p><input id="shareFile" type="file" onchange="previewFile()"></div>
+  <div id="shareResult"></div>
+  <p class="mini">Agar menghasilkan link publik seperti MediaFire, KeavctHub perlu dihubungkan ke layanan cloud storage dan backend. Link lokal tidak bisa dibagikan ke orang lain.</p>`}
+};
+function openTool(key){const t=config[key];$('toolTitle').textContent=t.title;$('toolDesc').textContent=t.desc;$('toolContent').innerHTML=t.html;$('workspace').classList.remove('hidden');$('workspace').scrollIntoView({behavior:'smooth',block:'start'});}
+function closeTool(){$('workspace').classList.add('hidden');$('tools').scrollIntoView({behavior:'smooth'});}
+function checkTikTok(){const v=$('ttUrl').value.trim();const out=$('ttResult');const ok=/^https:\/\/(www\.)?(tiktok\.com|vm\.tiktok\.com|vt\.tiktok\.com)\//i.test(v);out.className='result '+(ok?'success':'error');out.textContent=ok?'Format tautan terlihat seperti link TikTok. Tool ini belum mengambil atau mengunduh video.':'Masukkan tautan TikTok HTTPS yang valid.';}
+function previewFile(){const f=$('shareFile').files[0];if(!f)return;const out=$('shareResult');out.className='result success';out.textContent='File dipilih: '+f.name+' · '+formatBytes(f.size)+'. File masih tersimpan di perangkatmu.';}
+function formatBytes(n){if(n<1024)return n+' B';if(n<1048576)return (n/1024).toFixed(1)+' KB';return (n/1048576).toFixed(2)+' MB';}
+async function convertMP3(){
+ const file=$('audioFile').files[0],out=$('mp3Result'),btn=$('convertBtn');
+ if(!file){out.className='result error';out.textContent='Pilih file audio terlebih dahulu.';return;}
+ btn.disabled=true;btn.textContent='Memproses...';out.className='result';out.textContent='Memuat library converter dan membaca audio...';
+ try{
+  if(!window.lamejs){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/lamejs@1.2.1/lame.min.js';s.onload=resolve;s.onerror=()=>reject(new Error('Library converter gagal dimuat. Periksa koneksi internet.'));document.head.appendChild(s);});}
+  const buffer=await file.arrayBuffer();const AudioCtx=window.AudioContext||window.webkitAudioContext;if(!AudioCtx)throw new Error('Browser ini belum mendukung pemrosesan audio.');
+  const ctx=new AudioCtx();const decoded=await ctx.decodeAudioData(buffer.slice(0));await ctx.close();
+  const channels=Math.min(2,decoded.numberOfChannels),sampleRate=decoded.sampleRate;
+  const encoder=new lamejs.Mp3Encoder(channels,sampleRate,128);const left=decoded.getChannelData(0);const right=channels===2?decoded.getChannelData(1):null;
+  const chunk=1152,parts=[];
+  for(let i=0;i<left.length;i+=chunk){
+   const l=new Int16Array(Math.min(chunk,left.length-i));const r=channels===2?new Int16Array(l.length):null;
+   for(let j=0;j<l.length;j++){let a=Math.max(-1,Math.min(1,left[i+j]));l[j]=a<0?a*32768:a*32767;if(r){let b=Math.max(-1,Math.min(1,right[i+j]));r[j]=b<0?b*32768:b*32767;}}
+   const data=channels===2?encoder.encodeBuffer(l,r):encoder.encodeBuffer(l);if(data.length)parts.push(new Int8Array(data));
+  }
+  const end=encoder.flush();if(end.length)parts.push(new Int8Array(end));
+  const blob=new Blob(parts,{type:'audio/mpeg'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=file.name.replace(/\.[^.]+$/,'')+'.mp3';a.textContent='Unduh file MP3';a.className='btn';a.style.display='inline-block';a.style.textDecoration='none';a.style.marginTop='4px';
+  out.className='result success';out.textContent='Konversi selesai · '+formatBytes(blob.size)+' ';out.appendChild(document.createElement('br'));out.appendChild(a);
+ }catch(e){out.className='result error';out.textContent='Gagal mengonversi: '+e.message;}
+ finally{btn.disabled=false;btn.textContent='Konversi ke MP3';}
+}
+</script>
+</body>
+</html>
